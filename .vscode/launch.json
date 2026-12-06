@@ -40,6 +40,17 @@
             "justMyCode": true
         },
         {
+            "name": "Backend: Transcribe Audio + Ingest",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "app.rag.transcribe",
+            "args": ["--ingest"],
+            "cwd": "${workspaceFolder}/backend",
+            "python": "${workspaceFolder}/backend/.venv/Scripts/python.exe",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
             "name": "Backend: OpenAI Connect Test",
             "type": "debugpy",
             "request": "launch",

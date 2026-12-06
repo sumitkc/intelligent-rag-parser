@@ -26,6 +26,9 @@ class Settings:
     transcripts_dir: str = field(
         default_factory=lambda: os.getenv("TRANSCRIPTS_DIR", str(STORE_DIR / "transcripts"))
     )
+    transcribe_model: str = field(
+        default_factory=lambda: os.getenv("TRANSCRIBE_MODEL", "gpt-4o-transcribe-diarize")
+    )
     embedding_model: str = field(
         default_factory=lambda: os.getenv("EMBEDDING_MODEL", "text-embedding-3-small")
     )
